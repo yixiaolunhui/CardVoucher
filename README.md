@@ -1,3 +1,5 @@
+
+
 # 卡券常用的锯齿布局
 
 ##效果图:
@@ -28,7 +30,7 @@
 | CardVoucher_Radius | float |设置半径
 | CardVoucher_Spacing | float |设置间距
 | CardVoucher_Color | color |设置锯齿颜色
-| CardVoucher_Orientation | integer |设置方向
+| CardVoucher_Orientation | integer |设置方向（horizontal、vertical、all）
 | CardVoucher_Shape | integer |设置图形
 
 
@@ -36,4 +38,4 @@
 
         dependencies {
              compile 'com.dalong:cardvoucher:1.0.0'
-        }      
+        }
